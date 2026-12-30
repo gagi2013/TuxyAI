@@ -1,0 +1,1 @@
+hi there! im gagi, and this is my AI called TuxyAI! just run setup.bat and it will pull the ollama package thingy (idk), install python and create the files, and do something else idk what (i forgot) but yeah, thats it.
